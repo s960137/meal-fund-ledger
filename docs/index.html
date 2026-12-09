@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0e7772" />
+    <meta name="description" content="餐費帳本互動示範：用虛構資料體驗加值、多人訂餐扣款、餘額查詢與提醒。" />
+    <title>餐費帳本｜互動示範</title>
+    <link rel="icon" href="./images/demo-favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./demo.css" />
+    <script src="./demo.js" defer></script>
+  </head>
+  <body>
+    <div class="demo-banner"><span>✨ 互動示範</span> 所有初始資料皆為虛構，操作不會影響正式帳本。</div>
+    <div class="layout">
+      <aside class="sidebar">
+        <a class="brand" href="./" aria-label="餐費帳本示範首頁"><span class="brand-mark">✳</span><span>餐費簿<small>MEAL FUND LEDGER</small></span></a>
+        <div class="sidebar-copy"><span class="sidebar-icon">♧</span><p>午餐、晚餐與其他餐費，<br />都在同一本帳裡。</p></div>
+        <div class="sidebar-bottom"><strong>展示模式</strong><p>資料只儲存在這台裝置的瀏覽器。不需登入，也不連接正式資料庫。</p><a href="https://github.com/s960137/meal-fund-ledger">查看 GitHub 原始碼 ↗</a></div>
+      </aside>
+
+      <main class="main">
+        <header class="page-header"><div><span class="eyebrow">MEAL FUND / 互動展示</span><h1>餐費帳本<span class="title-dot">.</span></h1><p>從訂餐到餘額提醒，讓日常記錄輕鬆一點。</p></div><button id="reset-demo" class="button button-outline" type="button">↺ 重設示範資料</button></header>
+
+        <section class="stats" aria-label="帳本統計">
+          <article class="stat"><span class="stat-icon">＄</span><span>代管總餘額</span><strong id="total-balance">—</strong><small id="active-count">—</small></article>
+          <article class="stat"><span class="stat-icon">♧</span><span>待聯絡家長</span><strong id="low-count">—</strong><small>低於各帳戶提醒門檻</small></article>
+          <article class="stat"><span class="stat-icon">▤</span><span>近期交易</span><strong id="transaction-count">—</strong><small>加值與餐費統一記錄</small></article>
+        </section>
+
+        <section class="card quick-entry" aria-labelledby="entry-title"><div class="section-heading"><div><span class="eyebrow">常用操作</span><h2 id="entry-title">快速新增餐費交易</h2><p>同一種餐點，一次勾選多位孩子即可分別扣款。</p></div><span class="heading-icon">＋</span></div>
+          <form id="transaction-form"><fieldset><legend>勾選孩子（可複選）</legend><div class="picker-toolbar"><strong id="selected-count">已選 0 位</strong><div><button id="select-all" class="text-button" type="button">全選</button><button id="clear-selection" class="text-button" type="button">清除</button></div></div><div id="student-options" class="student-options"></div></fieldset>
+            <div class="form-grid"><label>日期<input id="transaction-date" type="date" required /></label><label>類型<select id="transaction-type"><option value="deduction">餐費扣款</option><option value="topup">家長加值</option><option value="adjustment">調整款</option></select></label><label>每位金額<input id="transaction-amount" type="number" min="1" step="1" placeholder="例如 100" required /></label><label>用途／餐別<input id="transaction-note" type="text" maxlength="80" placeholder="例如：雞腿便當" /></label><button id="submit-transaction" class="button button-dark" type="submit">請先勾選孩子</button></div>
+          </form>
+        </section>
+
+        <section class="card overview" aria-labelledby="overview-title"><div class="section-heading"><div><span class="eyebrow">即時總覽</span><h2 id="overview-title">所有孩子目前餘額</h2></div><span id="overview-count" class="count-pill">—</span></div><div class="table-wrap"><table><thead><tr><th>孩子姓名</th><th>家長稱呼</th><th>目前餘額</th><th>提醒門檻</th><th>狀態</th><th>操作</th></tr></thead><tbody id="account-rows"></tbody></table></div><p id="empty-accounts" class="empty" hidden>目前沒有孩子，從下方新增一位開始吧。</p></section>
+
+        <div class="lower-grid"><section id="history-section" class="card" aria-labelledby="history-title"><div class="section-heading"><div><span class="eyebrow">查詢紀錄</span><h2 id="history-title">單一孩子歷史</h2></div></div><label class="block-label">選擇孩子<select id="history-select"></select></label><div id="history-content"></div></section>
+          <section class="card" aria-labelledby="reminders-title"><div class="section-heading"><div><span class="eyebrow">需要處理</span><h2 id="reminders-title">低餘額清單</h2></div></div><div id="reminder-list"></div></section></div>
+
+        <section class="card create-child" aria-labelledby="create-title"><div class="section-heading"><div><span class="eyebrow">建立新紀錄</span><h2 id="create-title">新增孩子</h2></div></div><form id="child-form" class="child-form"><label>孩子姓名<input id="child-name" type="text" maxlength="40" placeholder="例如：小安" required /></label><label>家長稱呼（可不填）<input id="guardian-name" type="text" maxlength="40" placeholder="例如：小安家長" /></label><label>提醒門檻<input id="threshold" type="number" min="0" step="1" value="500" required /></label><button class="button button-teal" type="submit">新增孩子</button></form></section>
+
+        <section class="card recent" aria-labelledby="recent-title"><div class="section-heading"><div><span class="eyebrow">最近資料</span><h2 id="recent-title">全部近期交易</h2></div></div><div class="table-wrap"><table><thead><tr><th>日期</th><th>孩子</th><th>項目</th><th>金額</th></tr></thead><tbody id="recent-rows"></tbody></table></div></section>
+
+        <footer>示範版僅供體驗，請勿輸入真實孩子或家長資料。<a href="https://github.com/s960137/meal-fund-ledger">GitHub 專案</a></footer>
+      </main>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
