@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img" aria-labelledby="title desc">
+  <title id="title">餐費帳本示範畫面</title>
+  <desc id="desc">使用虛構資料呈現統計、多人餐費扣款與孩子餘額列表。</desc>
+  <style>
+    text{font-family:"Noto Sans TC","Microsoft JhengHei",Arial,sans-serif}
+    .dark{fill:#17252a}.muted{fill:#75858a}.green{fill:#0d7269}.bold{font-weight:700}.heavy{font-weight:800}
+    .card{fill:#fff;stroke:#dbe2de;stroke-width:1.5}.small{font-size:16px}.body{font-size:18px}.title{font-size:31px}
+  </style>
+  <rect width="1440" height="960" rx="20" fill="#f4f6f4"/>
+  <rect width="220" height="960" rx="20" fill="#17252a"/>
+  <rect x="196" width="24" height="960" fill="#17252a"/>
+  <text x="36" y="67" fill="#f1f8f4" font-size="29" class="heavy">餐費簿</text>
+  <path d="M37 104H182" stroke="#45615e" stroke-width="1"/>
+  <text x="36" y="143" fill="#bbd2ca" font-size="16">午餐 · 晚餐 · 其他餐費</text>
+  <text x="36" y="175" fill="#bbd2ca" font-size="16">一本帳，即時掌握</text>
+  <rect x="255" y="37" width="196" height="27" rx="13.5" fill="#dceee5"/>
+  <text x="270" y="56" fill="#0d7269" font-size="13" class="heavy">MEAL FUND / 內部管理</text>
+  <text x="255" y="112" class="dark heavy title">餐費帳本</text>
+  <circle cx="1190" cy="88" r="5" fill="#36a269"/>
+  <text x="1204" y="94" class="muted small">帳本已同步</text>
+  <rect x="255" y="145" width="360" height="151" rx="16" class="card"/>
+  <rect x="627" y="145" width="360" height="151" rx="16" class="card"/>
+  <rect x="999" y="145" width="390" height="151" rx="16" class="card"/>
+  <circle cx="287" cy="178" r="15" fill="#e8f3ed"/><text x="280" y="184" class="green heavy small">$</text>
+  <text x="277" y="218" class="muted small">代管總餘額</text>
+  <text x="277" y="260" class="dark heavy" font-size="33">$7,100</text>
+  <circle cx="659" cy="178" r="15" fill="#e8f3ed"/><text x="653" y="184" class="green heavy small">!</text>
+  <text x="649" y="218" class="muted small">待聯絡家長</text>
+  <text x="649" y="260" class="dark heavy" font-size="33">1 戶</text>
+  <circle cx="1031" cy="178" r="15" fill="#e8f3ed"/><path d="M1025 174h13m-13 6h13m-13 6h9" stroke="#0d7269" stroke-width="2" stroke-linecap="round"/>
+  <text x="1021" y="218" class="muted small">近期交易</text>
+  <text x="1021" y="260" class="dark heavy" font-size="33">12 筆</text>
+  <rect x="255" y="314" width="1134" height="335" rx="17" fill="#fff" stroke="#b9d8ce" stroke-width="1.5"/>
+  <text x="277" y="350" class="green heavy" font-size="13">常用操作</text>
+  <text x="277" y="380" class="dark heavy" font-size="24">快速新增餐費交易</text>
+  <rect x="277" y="397" width="1090" height="146" rx="11" fill="#fff" stroke="#dbe2de" stroke-width="1.5"/>
+  <text x="295" y="426" fill="#53626a" class="bold small">勾選孩子（可複選）</text>
+  <text x="1215" y="426" class="green bold small">已選 3 位</text>
+  <rect x="295" y="445" width="244" height="43" rx="8" fill="#eef7f2" stroke="#69aa98"/>
+  <rect x="306" y="457" width="17" height="17" rx="3" fill="#0d7269"/>
+  <path d="M310 465l4 4 6-8" fill="none" stroke="#fff" stroke-width="2"/>
+  <text x="334" y="472" class="green bold small">小安</text><text x="457" y="472" class="muted" font-size="14">$1,400</text>
+  <rect x="548" y="445" width="244" height="43" rx="8" fill="#eef7f2" stroke="#69aa98"/>
+  <rect x="559" y="457" width="17" height="17" rx="3" fill="#0d7269"/>
+  <path d="M563 465l4 4 6-8" fill="none" stroke="#fff" stroke-width="2"/>
+  <text x="587" y="472" class="green bold small">小晴</text><text x="708" y="472" class="muted" font-size="14">$1,900</text>
+  <rect x="801" y="445" width="244" height="43" rx="8" fill="#eef7f2" stroke="#69aa98"/>
+  <rect x="812" y="457" width="17" height="17" rx="3" fill="#0d7269"/>
+  <path d="M816 465l4 4 6-8" fill="none" stroke="#fff" stroke-width="2"/>
+  <text x="840" y="472" class="green bold small">宇辰</text><text x="963" y="472" class="muted" font-size="14">$900</text>
+  <rect x="1054" y="445" width="244" height="43" rx="8" fill="#fbfcfb" stroke="#e4e9e6"/>
+  <rect x="1065" y="457" width="17" height="17" rx="3" fill="#fff" stroke="#9caeaa"/>
+  <text x="1093" y="472" class="dark bold small">樂樂</text><text x="1209" y="472" class="muted" font-size="14">$1,400</text>
+  <text x="279" y="573" class="muted" font-size="14">日期</text>
+  <text x="501" y="573" class="muted" font-size="14">類型</text>
+  <text x="723" y="573" class="muted" font-size="14">每位金額</text>
+  <text x="945" y="573" class="muted" font-size="14">用途／餐別</text>
+  <rect x="277" y="583" width="208" height="43" rx="8" fill="#fff" stroke="#dbe2de"/>
+  <text x="292" y="611" class="dark small">2026-12-10</text>
+  <rect x="499" y="583" width="208" height="43" rx="8" fill="#fff" stroke="#dbe2de"/>
+  <text x="514" y="611" class="dark small">餐費扣款</text>
+  <rect x="721" y="583" width="208" height="43" rx="8" fill="#fff" stroke="#dbe2de"/>
+  <text x="736" y="611" class="dark small">100</text>
+  <rect x="943" y="583" width="229" height="43" rx="8" fill="#fff" stroke="#dbe2de"/>
+  <text x="958" y="611" class="dark small">雞腿便當</text>
+  <rect x="1185" y="583" width="182" height="43" rx="8" fill="#17252a"/>
+  <text x="1205" y="611" fill="#fff" class="bold small">確認扣款 3 位</text>
+  <rect x="255" y="667" width="1134" height="266" rx="17" class="card"/>
+  <text x="277" y="701" class="green heavy" font-size="13">即時總覽</text>
+  <text x="277" y="731" class="dark heavy" font-size="24">所有孩子目前餘額</text>
+  <text x="1277" y="728" class="muted small">6 位孩子</text>
+  <text x="280" y="765" class="muted" font-size="14">孩子姓名</text>
+  <text x="572" y="765" class="muted" font-size="14">目前餘額</text>
+  <text x="824" y="765" class="muted" font-size="14">提醒門檻</text>
+  <text x="1066" y="765" class="muted" font-size="14">狀態</text>
+  <path d="M276 780H1367M276 829H1367M276 878H1367" stroke="#edf0ee"/>
+  <text x="280" y="812" class="dark bold small">小安</text><text x="572" y="812" class="green bold small">$1,400</text><text x="824" y="812" class="dark small">$500</text>
+  <rect x="1065" y="791" width="82" height="28" rx="14" fill="#e8f3ed"/><text x="1076" y="810" class="green bold" font-size="13">餘額充足</text>
+  <text x="1231" y="811" class="green bold" font-size="14">查看歷程</text>
+  <text x="280" y="861" class="dark bold small">小晴</text><text x="572" y="861" class="green bold small">$1,900</text><text x="824" y="861" class="dark small">$500</text>
+  <rect x="1065" y="840" width="82" height="28" rx="14" fill="#e8f3ed"/><text x="1076" y="859" class="green bold" font-size="13">餘額充足</text>
+  <text x="1231" y="860" class="green bold" font-size="14">查看歷程</text>
+  <text x="280" y="910" class="dark bold small">珮珮</text><text x="572" y="910" fill="#b54337" class="bold small">$400</text><text x="824" y="910" class="dark small">$500</text>
+  <rect x="1065" y="889" width="66" height="28" rx="14" fill="#f6e1da"/><text x="1077" y="908" fill="#b54337" class="bold" font-size="13">需提醒</text>
+  <text x="1231" y="909" class="green bold" font-size="14">查看歷程</text>
+  <rect x="1258" y="31" width="104" height="28" rx="14" fill="#fff" stroke="#dbe2de"/>
+  <text x="1271" y="50" fill="#53626a" font-size="12" class="bold">DEMO DATA</text>
+</svg>
